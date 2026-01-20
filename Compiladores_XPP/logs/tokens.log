@@ -1,0 +1,19 @@
+Linha 1 | Token: 15 | Lexema: Teste
+Linha 1 | Token: 19 | Lexema: {
+Linha 2 | Token: 2 | Lexema: int
+Linha 2 | Token: 15 | Lexema: soma
+Linha 2 | Token: 19 | Lexema: (
+Linha 2 | Token: 2 | Lexema: int
+Linha 2 | Token: 15 | Lexema: a
+Linha 2 | Token: 19 | Lexema: ,
+Linha 2 | Token: 2 | Lexema: int
+Linha 2 | Token: 15 | Lexema: b
+Linha 2 | Token: 19 | Lexema: )
+Linha 2 | Token: 19 | Lexema: {
+Linha 3 | Token: 8 | Lexema: return
+Linha 3 | Token: 15 | Lexema: a
+Linha 3 | Token: 18 | Lexema: +
+Linha 3 | Token: 15 | Lexema: b
+Linha 4 | Token: 19 | Lexema: }
+Linha 5 | Token: 19 | Lexema: }
+Linha 7 | Token: 20 | Lexema: 
